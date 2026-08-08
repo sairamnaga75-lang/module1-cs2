@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Paris Information</string>
+
+    <!-- Image Description -->
+    <string name="paris_eiffel_tower_desc">Eiffel Tower in Paris with beautiful sky</string>
+
+    <!-- About Paris -->
+    <string name="about_paris">Paris is the capital and most populous city of France. Located on the Seine River, it is known for its art, fashion, gastronomy, and culture. The city is home to iconic landmarks such as the Eiffel Tower, the Louvre Museum, Notre-Dame Cathedral, and the Champs-Élysées.\n\nOften called the \"City of Light\" (La Ville Lumière), Paris has been a center of art and learning since the Middle Ages. Today, it remains one of the world\'s leading business and cultural centers.</string>
+
+    <!-- Key Facts -->
+    <string name="key_facts">• Population: 2.1 million (City), 12 million (Metro)\n• Area: 105.4 km²\n• Language: French\n• Currency: Euro (€)\n• Famous Landmarks: Eiffel Tower, Louvre, Notre-Dame\n• Nickname: The City of Light\n• Founded: 3rd century BC\n• Time Zone: CET (UTC+1)</string>
+
+    <!-- Links -->
+    <string name="official_website">Official Paris Website: https://www.paris.fr</string>
+    <string name="wikipedia_link">Wikipedia: https://en.wikipedia.org/wiki/Paris</string>
+    <string name="tourism_link">Tourism Information: https://en.parisinfo.com</string>
+</resources>
